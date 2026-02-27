@@ -1,0 +1,6 @@
+# Object files
+*.o
+
+# Our binaries
+gap_test
+bspace_test
