@@ -2,6 +2,7 @@
  * @brief An implementation of birthday spacings test for `rand` and `lrand48`
  * functions from glibc. Some other generators including the OS-level CSPRNG
  * were added.
+ * @copyright Written by A.L. Voskov, released into the public domain.
  */
 #include <stdio.h>
 #include <stdlib.h>

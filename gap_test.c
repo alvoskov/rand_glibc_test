@@ -1,6 +1,7 @@
 /**
  * @brief An implementation of gap test for `rand` function from glibc.
  * The `arc4random` function is used as a reference generator.
+ * @copyright Written by A.L. Voskov, released into the public domain.
  */
 #include <stdio.h>
 #include <stdint.h>
@@ -16,7 +17,7 @@ int main()
     srand(arc4random());
     for (long long i = 0; i < 1LL << 31; i++) {
         const uint32_t u = (uint32_t)rand();
-        //const uint32_t u = (uint32_t)arc4random() >> 1;//(uint32_t)rand();
+        //const uint32_t u = (uint32_t)arc4random() >> 1;
         if (u >> 21 == 0) {
             if (prev_gap != -1) {
                 long long gap_len = i - prev_gap - 1;
