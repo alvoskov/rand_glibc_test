@@ -1,4 +1,4 @@
-FLAGS = -Wall -Werror -O3 -std=gnu99
+FLAGS = -Wall -Wextra -Werror -O3 -std=gnu99
 .PHONY: all clean
 all: gap_test bspace_test
 gap_test: gap_test.c
